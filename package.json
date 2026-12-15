@@ -1,0 +1,23 @@
+{
+  "name": "southern-railways-archive",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jm-frost/southern-railways-archive.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jm-frost/southern-railways-archive/issues"
+  },
+  "homepage": "https://github.com/jm-frost/southern-railways-archive#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
